@@ -36,7 +36,7 @@ Electric Fleet Spotlight Panel (Right Hero Card): A dedicated EV performance hub
 
 Business Impact & InsightsEV Revenue Leadership: Electric vehicles are the single largest revenue driver ($56,985.80 out of $136.22K total net revenue) and capture over a third (34.6%) of all rental bookings, validating continued investment in EV fleet capacity.
 
-Weekend Peak Staffing & Charging: The Smart Narrative highlights that 10:00 AM on Weekends accounts for 11.00% of average daily bookings—exceeding weekday 10:00 AM demand by 2.20 bookings per day-enabling managers to schedule vehicle prep and EV charging ahead of weekend morning rushes.
+Weekend Peak Staffing & Charging: The Smart Narrative highlights that 10:00 AM on Weekends accounts for 11.00% of average daily bookings, which are exceeding weekday 10:00 AM demand by 2.20 bookings per day. This enables managers to schedule vehicle prep and EV charging ahead of weekend morning rushes.
 
 Powertrain Portfolio Balance: Comparing Electric ($57K) against Gasoline ($35K) and Hybrid options ($44K combined) helps procurement teams optimize fleet mix by city.
 
